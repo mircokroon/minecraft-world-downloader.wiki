@@ -1,5 +1,5 @@
 # Authentication
-If you are using the standard launcher, authentication should happen automatically. If your Minecraft installation cannot be found, you can indicate where it is located with `-m /path/to/.minecraft/`. By default, this is set to `%appdata%\.minecraft`.
+If you are using the standard launcher, authentication should happen automatically. If your Minecraft installation cannot be found, you can indicate where it is located in the settings menu, or with `-m /path/to/.minecraft/`. By default, this is set to `%appdata%\.minecraft`.
 
 If you are using a custom launcher, or authentication does not work for any reason, you need to enter your authentication details manually. 
 
