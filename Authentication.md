@@ -9,7 +9,7 @@ When running the application directly, navigate to the `Authentication` tab in t
 If you're running the application from a commandline, you can use the `-u [USERNAME]` and `-t [ACCESS TOKEN]` arguments instead. 
 
 ## Access token
-The access token is needed to authenticate with Mojang. It changes frequently and cannot be used to gain permanent access to your account. To ensure that it you are using the latest token, it is recommend to start Minecraft before locating the token.
+The access token is needed to authenticate with Mojang. It changes frequently and cannot be used to gain permanent access to your account. To ensure that you are using the latest token, it is recommend to start Minecraft before locating the token.
 
 The access token is over 300 characters long and will typically be the longest line in any file it is stored in.
 
