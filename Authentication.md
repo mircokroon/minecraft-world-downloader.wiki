@@ -12,7 +12,7 @@ The access token is needed to authenticate with Mojang. It changes frequently an
 
 ### Getting the access token
 1. Ensure Minecraft is running.
-2. Open a terminal or commandline. For windows, this can be done by searching for "cmd" in the start menu and pressing enter.
+2. Open a terminal or commandline. For windows, this can be done by searching for `cmd` in the start menu and pressing enter.
 3. Type one of the following, followed by pressing enter, to find all Java processes running:
    - For Windows: `wmic process where "name like 'java%'"`
    - For Linux: `ps -fC java`
