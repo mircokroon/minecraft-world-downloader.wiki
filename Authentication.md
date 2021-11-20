@@ -12,14 +12,17 @@ The access token is needed to authenticate with Mojang. It changes frequently an
 
 ### Getting the access token
 1. Ensure Minecraft is running.
-2. Open a terminal or commandline. For windows, this can be done by searching for `cmd` in the start menu and pressing enter.
+2. Open a terminal or commandline. For windows, this can be done by searching for `PowerShell` in the start menu and pressing enter.
 3. Type one of the following, followed by pressing enter, to find all Java processes running:
-   - For Windows: `wmic process where "name like 'java%'"`
+   - For Windows: `Get-WmiObject -Query "SELECT CommandLine FROM Win32_Process WHERE Name LIKE ""%Java%"" AND CommandLine LIKE ""%accessToken%""" | Select-Object -Property CommandLine | Out-String -width 9999`
    - For Linux: `ps -fC java`
    - For Mac: `ps ax | grep "java"`
 4. Copy the output. Usually this is done by drag-selecting it and right-clicking the selection.
 5. Paste the contents in a text editor (e.g. Notepad)
 6. Search for "accessToken" in the contents, and copy the long string of text immediately after it. It may span multiple lines of text as it is generally hundreds of characters long.
+
+### Third-party launchers
+Some third-party launchers use a different method of passing the authentication details to Minecraft, you may have to use the default launcher to ensure that the authentication details can be retrieved. 
 
 ### Old instructions
 If you are using a third party launcher or an older version of the launcher, you may be able to use the older and simpler instructions here:
