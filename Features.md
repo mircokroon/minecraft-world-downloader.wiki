@@ -2,15 +2,17 @@ Some download options are unavailable in certain versions, mostly due to the dif
 
 A table of all features and the versions on which they are fully supported can be seen here:
 
-| Feature | 1.17 | 1.16.5 | 1.15.2 | 1.14.4 | 1.13.2 | 1.12.2 |
-|   ---   |  --- | ---  |   ---  | ---    | ---    | ---    |
-| Download blocks | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Download inventories | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: |   | :heavy_check_mark: |
-| Download map contents | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: |  | :heavy_check_mark: |
-| Download basic entity data | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Download item frames | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: |  |   | |
-| Download armor stands | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: |  |   | |
-| Download modded blocks |  |   |  |  |  | |
+| Feature | 1.18 | 1.17 | 1.16.5 | 1.15.2 | 1.14.4 | 1.13.2 | 1.12.2 |
+|   ---   |  --- |  --- | ---  |   ---  | ---    | ---    | ---    |
+| Download blocks | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Download container contents | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: |   | :heavy_check_mark: |
+| Download map contents | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: |  | :heavy_check_mark: |
+| Download basic entity data | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Download item frames | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: |  |   | |
+| Download armor stands | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: |  |   | |
+| Download villager trade  | :heavy_check_mark: | |   |   |  |  |  | |
+| Download command blocks  | :heavy_check_mark: | |   |   |  |  |  | |
+| Download modded blocks | |   |   |  |  |  | |
 |  |  |  |  |  |
-| Overview map | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Extend render distance | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Overview map | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Extend render distance | | :heavy_check_mark: | :heavy_check_mark:  |  :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
