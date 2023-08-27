@@ -14,7 +14,7 @@ The access token is needed to authenticate with Mojang. It changes frequently an
 1. Ensure Minecraft is running.
 2. Open a terminal or commandline. For windows, this can be done by searching for `PowerShell` in the start menu and pressing enter.
 3. Type one of the following, followed by pressing enter, to find all Java processes running:
-   - For Windows: `Get-WmiObject -Query "SELECT CommandLine FROM Win32_Process WHERE Name LIKE ""%Java%"" AND CommandLine LIKE ""%accessToken%""" | Select-Object -Property CommandLine | Out-String -width 9999`
+   - For Windows: `Get-CimInstance -Query 'SELECT CommandLine FROM Win32_Process WHERE Name LIKE "%Java%" AND CommandLine LIKE "%accessToken%"' | Select-Object -Property CommandLine | Out-String -width 9999`
    - For Linux: `ps -fC java`
    - For Mac: `ps ax | grep "java"`
 4. Copy the output. Usually this is done by drag-selecting it and right-clicking the selection.
